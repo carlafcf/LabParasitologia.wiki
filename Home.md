@@ -2,9 +2,9 @@ Welcome to the LabParasitologia wiki!
 
 # Pacotes
 
-1. pip install django-bootstrap4
-2. pip install django-crispy-forms
-3. pip install python-dateutil
+1. `pip install django-bootstrap4`
+2. `pip install django-crispy-forms`
+3. `pip install python-dateutil`
 
 # Criar projeto
 
